@@ -1,0 +1,18 @@
+name: issue-triage-minion
+title: Issue Triage Minion
+version: 0.1.0
+license: MIT
+author: hoasung01
+source_repository: https://github.com/hoasung01/issue-triage-minion
+sdk: openminion==0.1.26
+hackathon: Cortensor Hackathon #5
+description: >-
+  Small OpenMinion 0.1 agent that triages GitHub issues into structured
+  verdicts (category, priority, labels, assignee, next action) using only
+  READ_ONLY, idempotent tools.
+entrypoint: triage_agent.py
+demo_video: docs/demo/
+docs:
+  - docs/SDK_WORKFLOW.md
+  - docs/BUILDING_BLOCKS_TESTED.md
+  - docs/WHAT_WE_LEARNED.md
